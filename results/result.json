@@ -1,0 +1,17 @@
+{
+ "name": "uda4_mic",
+ "group": "P4_UDA",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the source-only reference",
+ "metric": "target val mIoU (19 classes, corrupted KITTI-STEP)",
+ "value": 0.1567,
+ "chance": 0.1544,
+ "first10_loss": 0.80329,
+ "last10_loss": 0.29174,
+ "gpu_h": 0.634,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 11:09",
+ "notes": "MIC (Hoyer et al. 2023): DAFormer + masked image consistency on the target (patch 32, mask ratio 0.7, EMA teacher on the full image). Workshop: on DAFormer, not on HRDA; 6000 steps, batch 4 + 4; peak VRAM 6.8 GiB; seed 777"
+}
